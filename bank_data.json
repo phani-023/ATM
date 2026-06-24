@@ -1,0 +1,16 @@
+{
+    "1566242448": {
+        "account_number": "1566242448",
+        "holder_name": "Phani",
+        "pin": "1234",
+        "balance": 1000.0,
+        "transactions": [
+            {
+                "type": "Initial Deposit",
+                "amount": 1000.0,
+                "balance": 1000.0,
+                "date": "24-06-2026 10:07:59"
+            }
+        ]
+    }
+}
